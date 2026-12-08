@@ -12,13 +12,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    tickets: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    tickets: "0xacc9bdf36C5b497F0A8d75402C765B18E109D0C5" as `0x${string}` | "",
+    feeVault: "0xFD94b112546F3786767A1abe0ba52731Cc3ba877" as `0x${string}` | "",
     /** The $TIX token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Tickets was deployed at. */
-  deployBlock: 0,
+  deployBlock: 20216776,
 
   /** ElyNames on Elysium, for typing wallets as name.ely and showing names next to wallets. */
   elyNames: {

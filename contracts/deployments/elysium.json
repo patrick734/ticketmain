@@ -1,0 +1,10 @@
+{
+  "chainId": 99901,
+  "deployBlock": 20216776,
+  "owner": "0x9232875Be992C8005D5ad5b713e0b7DD841ca136",
+  "treasury": "0x9232875Be992C8005D5ad5b713e0b7DD841ca136",
+  "feeBps": 50,
+  "TicketsFeeVault": "0xFD94b112546F3786767A1abe0ba52731Cc3ba877",
+  "Tickets": "0xacc9bdf36C5b497F0A8d75402C765B18E109D0C5",
+  "token": ""
+}
