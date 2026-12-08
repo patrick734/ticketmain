@@ -1,0 +1,28 @@
+[profile.default]
+src = "src"
+test = "test"
+script = "script"
+libs = ["lib", "node_modules"]
+solc_version = "0.8.26"
+optimizer = true
+optimizer_runs = 200
+# Elysium runs Cancun (Uniswap v4 uses transient storage there).
+evm_version = "cancun"
+remappings = [
+  "@openzeppelin/contracts/=node_modules/@openzeppelin/contracts/",
+  "forge-std/=lib/forge-std/src/",
+]
+
+[fuzz]
+runs = 256
+
+[rpc_endpoints]
+elysium = "${ELYSIUM_RPC_URL}"
+
+[etherscan]
+elysium = { key = "blockscout", url = "https://elysium.kinetiq.xyz/api", chain = 99901 }
+
+
+[lint]
+# Immutables keep conventional mixedCase names (feeVault) so the ABI reads naturally.
+exclude_lints = ["screaming-snake-case-immutable"]
